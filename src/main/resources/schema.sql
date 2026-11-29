@@ -6,4 +6,6 @@ CREATE TABLE IF NOT EXISTS products (
     description TEXT
 );
 
+ALTER TABLE products ADD COLUMN IF NOT EXISTS version BIGINT NOT NULL DEFAULT 0;
+
 CREATE INDEX IF NOT EXISTS idx_products_category ON products (category);
